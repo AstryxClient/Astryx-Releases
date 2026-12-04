@@ -34,7 +34,7 @@ The Astryx Launcher handles game installation, client updates and mod management
 
 ## Supported versions
 
-Astryx is currently available for **Minecraft 1.8.9 (Forge)**. We're working on bringing the full Astryx experience to newer Forge versions rather than releasing stripped-down versions of the client.
+Astryx is currently available for **Minecraft 1.8.9 (Forge)** and **Minecraft 1.12.2 (Forge)**.
 
 Regular Forge profiles are separate from Astryx and do not automatically include its features.
 
