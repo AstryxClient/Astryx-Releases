@@ -7,8 +7,8 @@
       "name": "Astryx 1.8.9",
       "minecraftVersion": "1.8.9",
       "forgeProfile": "1.8.9-forge1.8.9-11.15.1.2318-1.8.9",
-      "coreJarUrl": "https://github.com/AstryxClient/Astryx-Releases/releases/download/client-1.8.9-0.1.43/AstryxCore-0.1.43.jar",
-      "coreJarSha256": "3FE776AABC47891DBAC68293E6A7FE980F2E8BCC1FCAB536C318D92C55DD0C27"
+      "coreJarUrl": "https://github.com/AstryxClient/Astryx-Releases/releases/download/client-1.8.9-0.1.44/AstryxCore-0.1.44.jar",
+      "coreJarSha256": "DEFC73CA124FA7A1DE299569BF064B19DDD9057F1695AEB81BCB44FA9F8A9D43"
     },
     {
       "id": "astryx-forge-1.12.2",
@@ -16,8 +16,8 @@
       "minecraftVersion": "1.12.2",
       "forgeProfile": "1.12.2-forge-14.23.5.2864",
       "forgeBuild": "1.12.2-14.23.5.2864",
-      "coreJarUrl": "https://github.com/AstryxClient/Astryx-Releases/releases/download/client-1.12.2-0.1.26/Astryx-Forge-1.12.2-0.1.26.jar",
-      "coreJarSha256": "1F31A168F089838580D8C6D8D43B09D43A19715D0BF0B011C5AE71CAB83CEEA6"
+      "coreJarUrl": "https://github.com/AstryxClient/Astryx-Releases/releases/download/client-1.12.2-0.1.27/Astryx-Forge-1.12.2-0.1.27.jar",
+      "coreJarSha256": "C3AA6B8CB25306DE607AB56808C3D3522758962F342E225B35BA158B41B18FC5"
     },
     {
       "id": "astryx-forge-1.21.11",
