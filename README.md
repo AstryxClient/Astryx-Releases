@@ -1,55 +1,108 @@
 # Astryx Client
 
-Astryx is a custom Minecraft: Java Edition client with its own Windows launcher. It's built for players who want useful multiplayer features, a customisable HUD and a better-looking game without having to install dozens of separate mods.
+**Your game, your way.**
 
-A lot of Astryx's features are designed with Hypixel and Bed Wars in mind, but there's plenty to use outside of competitive multiplayer too.
+Astryx is a free, custom Minecraft: Java Edition client with its own standalone Windows launcher. Built for everything from competitive Bed Wars to survival SMPs, Astryx brings multiplayer utilities, visual customisation, quality-of-life modules and cosmetics together in one client.
 
-## Completely free
+[**Download Astryx**](https://github.com/AstryxClient/Astryx-Releases/releases/latest) · [Report a bug or suggest a feature](https://github.com/AstryxClient/Astryx-Releases/issues)
 
-Every module and cosmetic in Astryx is free. There are no premium tiers, subscriptions or paid upgrades. All you need is a valid Minecraft: Java Edition account.
+## Supported Minecraft versions
 
-## Some of our most useful modules
+| Minecraft version | Mod support | Ideal for |
+| --- | --- | --- |
+| **1.8.9** | Forge | Classic PvP and Bed Wars |
+| **1.12.2** | Forge | Legacy modded Minecraft and multiplayer |
+| **1.21.11** | Forge + compatible Fabric mods | Modern survival, SMPs and modded gameplay |
 
-- **Item Labels** — See what items are on the ground and how many there are without having to pick them up. Identical nearby items are grouped into labels with item counts, which is particularly useful around Bed Wars generators.
-- **Nick Detection** — Flags suspected nicked players in supported games, with a visible NICK indicator in the player list. Detection is not a guarantee of a player's identity.
-- **Automated Stat Checking** — View supported player statistics directly in the TAB player list without having to look up every player manually.
-- **Urchin Integration** — Look up player statistics and tags using the `/stats <player>` and `/tag <player>` commands. To use the Urchin-powered lookups, enter your own Urchin API key in the relevant module settings.
-- **Bed Wars Resource Tracker** — Keep track of resources with a customisable HUD display, including an icon-only option.
-- **Level Head and Notifier** — Display supported player levels and receive configurable multiplayer notifications.
+### Forge and Fabric together on 1.21.11
 
-Stat checking and nick detection are designed for supported matches rather than lobby-wide scanning. Results depend on the available data and external services, and may not always be accurate. Keep your API key private and check the rules of the server you're playing on before enabling multiplayer modules.
+Astryx 1.21.11 includes a compatibility layer that allows compatible Fabric mods to run alongside Forge mods in the same game instance. You don't need to switch between separate Forge and Fabric profiles just to use compatible mods from both ecosystems.
 
-## Make Minecraft your own
+The built-in launcher mod browser brings Forge and Fabric results together for 1.21.11, including when searching for mods through Modrinth. Not every Fabric mod is guaranteed to work through a compatibility layer; individual dependencies and mod conflicts can still affect compatibility.
 
-- **Custom HUD** — Move, resize and customise your FPS, CPS, keystrokes, ping, armour, potion effects, coordinates, scoreboard, player list and other HUD elements.
-- **Visual modules** — Custom crosshairs, zoom, block outlines, item physics, custom sky settings and visual animation controls.
-- **Custom menus** — Astryx's own main menu, multiplayer screens and module settings.
-- **Cosmetics** — Animated wings, cloaks, halos, accessories and more, all available for free. Supported cosmetics can be shared with other Astryx players.
-- **Friends and messaging** — Keep in touch with other Astryx users through the client and launcher.
-- **Discord Rich Presence** — Show your friends what you're playing, including supported servers, gamemodes and maps.
+## Featured modules
 
-## The launcher
+### Multiplayer and player information
 
-The Astryx Launcher handles game installation, client updates and mod management in one place. Browse compatible mods through Modrinth, import your own mods, manage game profiles and adjust memory allocation.
+| Module or feature | What it does |
+| --- | --- |
+| **Cheat Detector** | Flags suspicious player behaviour, including combat and movement patterns. Configurable speed and flight checks extend its usefulness beyond PvP servers to SMPs. Alerts are indicators, not proof of cheating. |
+| **Nick Detection** | Flags suspected nicked players in supported matches and displays a NICK indicator in TAB. |
+| **Automated TAB Stats** | Displays supported player statistics directly in the player list. |
+| **Urchin Integration** | Look up player statistics and tags using `/stats <player>` and `/tag <player>`. Enter your own Urchin API key in the relevant settings. |
+| **Level Head** | Displays supported player levels above players in games. |
+| **Notifier** | Configurable multiplayer notifications. |
+| **AutoGG / AutoGL** | Automatically sends configured good-game and good-luck messages in supported games. |
+| **Team** | Helps identify teammates in supported multiplayer modes. |
 
-## Supported versions
+### Survival, Bed Wars and quality of life
 
-Astryx is currently available for **Minecraft 1.8.9 (Forge)** and **Minecraft 1.12.2 (Forge)**.
+| Module or feature | What it does |
+| --- | --- |
+| **Item Labels** | Groups nearby identical dropped items into readable labels with quantities, especially useful around resource generators. |
+| **Resource Tracker** | Tracks Bed Wars resources in a customisable HUD, with an icon-only option. |
+| **Item Tracker** | Keeps track of selected items through a dedicated display. |
+| **Health Markers** | Displays entity health above players and mobs. |
+| **Block Info** | Shows information about the targeted block, including the appropriate harvesting tool. |
+| **Minimap** | Provides an overview of the surrounding terrain. |
+| **Waypoints** | Marks important locations and helps you navigate back to them. |
+| **TNT Timer** | Displays remaining TNT fuse time. |
+| **Hotkey utilities** | Configurable shortcuts for common in-game actions. |
+| **Food and saturation indicators** | Provides additional food-related information around the vanilla HUD. |
+
+### HUD and visual customisation
+
+- **HUD editor:** Move, resize and customise individual elements, including FPS, CPS, keystrokes, ping, armour, potion effects, coordinates, scoreboard and TAB.
+- **Zoom and custom crosshairs:** Personalise your view and aiming reticle.
+- **Block outlines and item physics:** Change how targeted blocks and dropped items are displayed.
+- **3D skins and animation controls:** Customise character rendering and visual animations.
+- **Sky and cloud settings:** Adjust the appearance of the world.
+- **Resource pack browser:** Find and manage packs with search and previews.
+
+Astryx also includes a custom module browser, main menu, multiplayer menu and configurable profiles. The client aims to provide a consistent experience across supported versions; individual module behaviour and availability can vary by Minecraft version and server.
+
+## Cosmetics — completely free
+
+Personalise your character with animated wings, cloaks, halos, mini-mes, wristbands and other accessories. Supported equipped cosmetics can be seen by other Astryx users.
+
+There are no premium tiers, subscriptions, paid cosmetics or modules locked behind a paywall. All you need is a valid Minecraft: Java Edition account.
+
+## Friends, messaging and Discord
+
+- Add friends and exchange messages through both the client and launcher.
+- Receive friend-message notifications without leaving your game.
+- Discord Rich Presence displays supported servers, gamemodes, maps and menu activity.
+
+## Astryx Launcher
+
+The standalone Windows launcher handles game installation, client updates and mod management in one place.
+
+- Install and switch between supported Astryx versions.
+- Browse compatible mods through Modrinth or import your own.
+- Browse Forge and Fabric mods together on Astryx 1.21.11.
+- Manage game profiles and memory allocation.
+- Sign in using your Microsoft account.
+- Receive client and launcher updates.
 
 Regular Forge profiles are separate from Astryx and do not automatically include its features.
 
-## Download
+## Download and installation
 
-1. Head to the [Releases](https://github.com/AstryxClient/Astryx-Releases/releases) page.
+1. Visit the [Releases page](https://github.com/AstryxClient/Astryx-Releases/releases).
 2. Download `AstryxClient.exe` from the latest release.
-3. Open the executable, sign in with your Microsoft account and select your Minecraft profile.
+3. Open the executable and sign in with your Microsoft account.
+4. Select your preferred Astryx Minecraft version and launch the game.
 
 `AstryxClient.exe` is the full standalone Windows launcher, not an installer. Astryx has Minecraft Services approval and supports Microsoft account sign-in. An internet connection is required to download the game and its dependencies.
 
+## Multiplayer compatibility
+
+Some features depend on server support, external services and available player data. Stat checking and nick detection are designed for supported matches rather than lobby-wide scanning. Cheat detection and player lookups can produce inaccurate results. Always check the rules of the server you're playing on before enabling multiplayer modules.
+
 ## Feedback and support
 
-Astryx is still in active development. If you find a bug or have an idea for a module or feature, feel free to [open an issue](https://github.com/AstryxClient/Astryx-Releases/issues).
+Astryx is actively developed. Found a bug, have a module suggestion or encountered a mod compatibility issue? [Open an issue](https://github.com/AstryxClient/Astryx-Releases/issues).
 
-When reporting a bug, include your Minecraft version, what happened and any relevant logs. Please remove personal information, API keys and account tokens before sharing logs.
+Include your Minecraft version, a description of the issue and relevant logs where possible. Remove personal information, API keys and account tokens before sharing logs.
 
 Astryx is an independent project and is not affiliated with Mojang, Microsoft, Hypixel, Modrinth or Urchin.
