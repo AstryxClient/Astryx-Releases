@@ -25,8 +25,8 @@
       "minecraftVersion": "1.21.11",
       "forgeProfile": "1.21.11-forge-61.1.16",
       "forgeBuild": "1.21.11-61.1.16",
-      "coreJarUrl": "https://github.com/AstryxClient/Astryx-Releases/releases/download/client-1.21.11-0.1.18/Astryx-Forge-1.21.11-0.1.18.jar",
-      "coreJarSha256": "A88FBB5169433FEDF35BD50E75FF303703943D1886BD276D82198E18A2EAF0B9"
+      "coreJarUrl": "https://github.com/AstryxClient/Astryx-Releases/releases/download/client-1.21.11-0.1.19/Astryx-Forge-1.21.11-0.1.19.jar",
+      "coreJarSha256": "7E950386915C3AD63A91778C6E07BBE1155EF4DA525624771120466FEE9D6F42"
     }
   ],
   "fabricCatalog": false
