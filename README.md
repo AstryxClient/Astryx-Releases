@@ -4,7 +4,7 @@
 
 Astryx is a free, custom Minecraft: Java Edition client with its own standalone Windows launcher. Built for everything from competitive Bed Wars to survival SMPs, Astryx brings multiplayer utilities, visual customisation, quality-of-life modules and cosmetics together in one client.
 
-[**Download Astryx**](https://github.com/AstryxClient/Astryx-Releases/releases/latest) · [Report a bug or suggest a feature](https://github.com/AstryxClient/Astryx-Releases/issues)
+[**Download Astryx**](https://github.com/AstryxClient/Astryx-Releases/releases/tag/launcher) · [Report a bug or suggest a feature](https://github.com/AstryxClient/Astryx-Releases/issues)
 
 ## Supported Minecraft versions
 
@@ -88,8 +88,8 @@ Regular Forge profiles are separate from Astryx and do not automatically include
 
 ## Download and installation
 
-1. Visit the [Releases page](https://github.com/AstryxClient/Astryx-Releases/releases).
-2. Download `AstryxClient.exe` from the latest release.
+1. Open the [current Windows launcher release](https://github.com/AstryxClient/Astryx-Releases/releases/tag/launcher).
+2. Download [`AstryxClient.exe`](https://github.com/AstryxClient/Astryx-Releases/releases/download/launcher/AstryxClient.exe).
 3. Open the executable and sign in with your Microsoft account.
 4. Select your preferred Astryx Minecraft version and launch the game.
 
