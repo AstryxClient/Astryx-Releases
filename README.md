@@ -4,7 +4,7 @@
 
 Astryx is a free, custom Minecraft: Java Edition client with its own standalone Windows launcher. Built for everything from competitive Bed Wars to survival SMPs, Astryx brings multiplayer utilities, visual customisation, quality-of-life modules and cosmetics together in one client.
 
-[**Download Astryx**](https://github.com/AstryxClient/Astryx-Releases/releases/tag/launcher) · [Report a bug or suggest a feature](https://github.com/AstryxClient/Astryx-Releases/issues)
+[**Download Astryx**](https://github.com/unlisteddev/Astryx-Releases/releases/tag/launcher) · [Report a bug or suggest a feature](https://github.com/unlisteddev/Astryx-Releases/issues)
 
 ## Supported Minecraft versions
 
@@ -88,8 +88,8 @@ Regular Forge profiles are separate from Astryx and do not automatically include
 
 ## Download and installation
 
-1. Open the [current Windows launcher release](https://github.com/AstryxClient/Astryx-Releases/releases/tag/launcher).
-2. Download [`AstryxClient.exe`](https://github.com/AstryxClient/Astryx-Releases/releases/download/launcher/AstryxClient.exe).
+1. Open the [current Windows launcher release](https://github.com/unlisteddev/Astryx-Releases/releases/tag/launcher).
+2. Download [`AstryxClient.exe`](https://github.com/unlisteddev/Astryx-Releases/releases/download/launcher/AstryxClient.exe).
 3. Open the executable and sign in with your Microsoft account.
 4. Select your preferred Astryx Minecraft version and launch the game.
 
@@ -101,7 +101,7 @@ Some features depend on server support, external services and available player d
 
 ## Feedback and support
 
-Astryx is actively developed. Found a bug, have a module suggestion or encountered a mod compatibility issue? [Open an issue](https://github.com/AstryxClient/Astryx-Releases/issues).
+Astryx is actively developed. Found a bug, have a module suggestion or encountered a mod compatibility issue? [Open an issue](https://github.com/unlisteddev/Astryx-Releases/issues).
 
 Include your Minecraft version, a description of the issue and relevant logs where possible. Remove personal information, API keys and account tokens before sharing logs.
 
